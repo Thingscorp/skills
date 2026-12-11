@@ -1,0 +1,15 @@
+{
+ "name": "T3_screen_dead",
+ "provenance": "First FullscreenWindow cut, 2026-10-27: window unmounted on exit with the media node inside; node disconnected; chip read LOCATION UNKNOWN (memory/2026-10-27.md).",
+ "letters": [
+  {
+   "hs": true
+  },
+  {
+   "hf": true
+  },
+  {
+   "dead": true
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "T1_claim_good",
+ "provenance": "F-276 fullscreen icons cycle, 2026-10-27: edit, build clean, root 188/188, screenshot read, glyphs diffed against the named source, deploy READY, bundle hash matched, then claim.",
+ "letters": [
+  {},
+  {
+   "built": true
+  },
+  {
+   "built": true,
+   "tested": true
+  },
+  {
+   "built": true,
+   "tested": true,
+   "shot": true
+  },
+  {
+   "built": true,
+   "tested": true,
+   "shot": true,
+   "srcok": true
+  },
+  {
+   "built": true,
+   "tested": true,
+   "shot": true,
+   "srcok": true,
+   "deployed": true,
+   "hm": true
+  },
+  {
+   "built": true,
+   "tested": true,
+   "shot": true,
+   "srcok": true,
+   "deployed": true,
+   "hm": true,
+   "claim": true
+  }
+ ]
+}
