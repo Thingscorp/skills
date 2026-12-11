@@ -20,6 +20,7 @@
     "./skills/material-color-system",
     "./skills/ralph-plan",
     "./skills/ralph-loop",
+    "./skills/ltl-verified-loop",
     "./skills/ralph-status",
     "./skills/ralph-stop",
     "./skills/ralph-swarm",
