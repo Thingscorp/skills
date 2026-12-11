@@ -1,0 +1,16 @@
+HOA: v1
+tool: "ltl3ba" "1.1.0"
+name: "BA for <>(deployed && hm)"
+States: 2
+Start: 0
+acc-name: Buchi
+Acceptance: 1 Inf(0)
+AP: 2 "deployed" "hm"
+properties: trans-labels explicit-labels state-acc no-univ-branch
+--BODY--
+State: 0 "T0_init"
+ [(!0) | (0 & !1)] 0
+ [(0 & 1)] 1
+State: 1 "accept_all" {0}
+ [t] 1
+--END--

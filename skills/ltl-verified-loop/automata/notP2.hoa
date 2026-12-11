@@ -1,0 +1,16 @@
+HOA: v1
+tool: "ltl3ba" "1.1.0"
+name: "BA for <>(!(claim -> (built && tested && shot && srcok)))"
+States: 2
+Start: 0
+acc-name: Buchi
+Acceptance: 1 Inf(0)
+AP: 5 "claim" "built" "shot" "srcok" "tested"
+properties: trans-labels explicit-labels state-acc no-univ-branch
+--BODY--
+State: 0 "T0_init"
+ [(!0) | (0 & 1 & 2 & 3 & 4)] 0
+ [(0 & !1) | (0 & 1 & !2) | (0 & 1 & 2 & !3) | (0 & 1 & 2 & 3 & !4)] 1
+State: 1 "accept_all" {0}
+ [t] 1
+--END--
