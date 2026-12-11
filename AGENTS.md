@@ -84,6 +84,7 @@ Pick the first matching row. Stop. Read that skill.
 | Need a Ralph loop's current state | ralph-status | skills/ralph-status/SKILL.md |
 | A Ralph loop must halt | ralph-stop | skills/ralph-stop/SKILL.md |
 | Independent Ralph lanes in parallel | ralph-swarm | skills/ralph-swarm/SKILL.md |
+| Loop must prove progress mechanically | ltl-verified-loop | skills/ltl-verified-loop/SKILL.md |
 | Bug or failure needs its root cause | systematic-debugging | skills/systematic-debugging/SKILL.md |
 | About to claim done, fixed, or passing | verification-before-completion | skills/verification-before-completion/SKILL.md |
 | Phase boundary (done? QA? switch?) | handoff | skills/handoff/SKILL.md |

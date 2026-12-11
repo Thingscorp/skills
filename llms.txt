@@ -30,6 +30,7 @@ Catalog: https://skills.sh/Thingscorp/skills
 - [material-color-system](https://github.com/Thingscorp/skills/blob/main/skills/material-color-system/SKILL.md): generate a UI color system from one source, every pair measured
 - [ralph-plan](https://github.com/Thingscorp/skills/blob/main/skills/ralph-plan/SKILL.md): plan a ticket queue
 - [ralph-loop](https://github.com/Thingscorp/skills/blob/main/skills/ralph-loop/SKILL.md): run a ticket queue across sessions
+- [ltl-verified-loop](https://github.com/Thingscorp/skills/blob/main/skills/ltl-verified-loop/SKILL.md): prove loop progress with a translated LTL monitor and a verdict per cycle
 - [ralph-status](https://github.com/Thingscorp/skills/blob/main/skills/ralph-status/SKILL.md): print a Ralph loop's current state
 - [ralph-stop](https://github.com/Thingscorp/skills/blob/main/skills/ralph-stop/SKILL.md): halt a Ralph loop without touching its queue
 - [ralph-swarm](https://github.com/Thingscorp/skills/blob/main/skills/ralph-swarm/SKILL.md): run independent ticket queues in parallel

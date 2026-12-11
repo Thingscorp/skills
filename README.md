@@ -80,6 +80,7 @@ Load **one** skill per job from `skills/<name>/SKILL.md` using the workflow map 
 | `material-color-system` | A UI color must be chosen, generated, fixed, or judged. Whole system from one source in HCT, every pair measured. |
 | `ralph-plan` | A Ralph topic needs a verified plan and item queue before the loop runs. |
 | `ralph-loop` | A ticket queue must be worked across sessions. Gate outside the worker. |
+| `ltl-verified-loop` | A loop must prove progress mechanically. LTL formulas, translated monitor, verdict per cycle. |
 | `ralph-status` | The current state of a Ralph loop. Branch, run state, item counts, next eligible item. |
 | `ralph-stop` | A Ralph loop must halt. Run state to stopped, item queue untouched, confirmed on read-back. |
 | `ralph-swarm` | Independent Ralph lanes in parallel. Results under `refs/ralph/swarm`. |

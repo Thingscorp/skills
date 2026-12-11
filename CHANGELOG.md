@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Promote `ltl-verified-loop` from experimental to the library: Opus-reviewed rewrite, bundled monitor, example properties, translated automata, and validation traces T1 to T4
 - Loading doctrine: measured skill-loading ranking from 2,602 native Jev simulations — per-task-lazy wins the razor; front-load and inject-and-drop banned
 - Harness adapters preferred over the raw skill when the session's harness matches
 - AUTHORING: adapter example lists all five `*-habits` skills; no default harness
